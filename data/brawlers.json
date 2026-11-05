@@ -1653,7 +1653,16 @@
       ],
       "rarity": "epic",
       "role": "controller",
-      "createdAt": "2025-12-26T13:20:38.140Z"
+      "createdAt": "2025-12-26T13:20:38.140Z",
+      "needsReview": true,
+      "reviewInfo": {
+        "type": "changed",
+        "changes": [
+          "새 가젯: NORTH WIND WALL",
+          "하이퍼차지 변경: BLIZZARD → RAGING BLIZZARD"
+        ],
+        "detectedAt": "2026-11-04T05:32:51.598Z"
+      }
     },
     {
       "id": 16000036,
@@ -1795,7 +1804,15 @@
       ],
       "rarity": "legendary",
       "role": "damageDealer",
-      "createdAt": "2025-12-26T13:20:38.140Z"
+      "createdAt": "2025-12-26T13:20:38.140Z",
+      "needsReview": true,
+      "reviewInfo": {
+        "type": "changed",
+        "changes": [
+          "하이퍼차지 변경: STAGE 5 → JUICED UP!"
+        ],
+        "detectedAt": "2026-11-04T05:32:51.598Z"
+      }
     },
     {
       "id": 16000039,
@@ -1938,7 +1955,16 @@
       "rarity": "mythic",
       "role": "controller",
       "createdAt": "2025-12-26T13:20:38.140Z",
-      "updatedAt": "2026-03-02T12:00:17.706Z"
+      "updatedAt": "2026-03-02T12:00:17.706Z",
+      "needsReview": true,
+      "reviewInfo": {
+        "type": "changed",
+        "changes": [
+          "새 가젯: AVALANCHE",
+          "새 스타파워: COLD SNAP"
+        ],
+        "detectedAt": "2026-11-04T05:32:51.598Z"
+      }
     },
     {
       "id": 16000042,
@@ -2934,7 +2960,16 @@
       ],
       "rarity": "legendary",
       "role": "damageDealer",
-      "createdAt": "2025-12-26T13:20:38.140Z"
+      "createdAt": "2025-12-26T13:20:38.140Z",
+      "needsReview": true,
+      "reviewInfo": {
+        "type": "changed",
+        "changes": [
+          "새 가젯: PRANKSTER'S SURPRISE",
+          "새 스타파워: JESTER'S PRIVILEGE"
+        ],
+        "detectedAt": "2026-11-04T05:32:51.598Z"
+      }
     },
     {
       "id": 16000064,
@@ -3028,7 +3063,15 @@
       ],
       "rarity": "epic",
       "role": "marksmen",
-      "createdAt": "2025-12-26T13:20:38.140Z"
+      "createdAt": "2025-12-26T13:20:38.140Z",
+      "needsReview": true,
+      "reviewInfo": {
+        "type": "changed",
+        "changes": [
+          "새 스타파워: GOBSTOPPER"
+        ],
+        "detectedAt": "2026-11-04T05:32:51.598Z"
+      }
     },
     {
       "id": 16000066,
@@ -3829,7 +3872,16 @@
       ],
       "rarity": "epic",
       "role": "supporter",
-      "createdAt": "2025-12-26T13:20:38.140Z"
+      "createdAt": "2025-12-26T13:20:38.140Z",
+      "needsReview": true,
+      "reviewInfo": {
+        "type": "changed",
+        "changes": [
+          "새 가젯: SECRET FORMULA",
+          "새 스타파워: STICKY TOPPINGS"
+        ],
+        "detectedAt": "2026-11-04T05:32:51.598Z"
+      }
     },
     {
       "id": 16000083,
@@ -5120,6 +5172,174 @@
       "createdAt": "2026-09-04T23:39:49.817Z",
       "updatedAt": "2026-10-23T08:55:45.186Z",
       "needsReview": false
+    },
+    {
+      "id": 16000111,
+      "name": "THUNDER FROGS",
+      "firstGadget": {
+        "name": "DOUBLE JUMPERS",
+        "image": null
+      },
+      "secondGadget": {
+        "name": "SOOTHING SHOCK",
+        "image": null
+      },
+      "firstStarPower": {
+        "name": "LEECH LANDING",
+        "image": null
+      },
+      "secondStarPower": {
+        "name": "SWAMP STOMPS",
+        "image": null
+      },
+      "hypercharge": {
+        "name": "",
+        "image": null
+      },
+      "gadgetBuff": {
+        "name": "",
+        "image": null
+      },
+      "starPowerBuff": {
+        "name": "",
+        "image": null
+      },
+      "hyperchargeBuff": {
+        "name": "",
+        "image": null
+      },
+      "rareGears": [
+        "speed",
+        "health",
+        "damage",
+        "vision",
+        "shield",
+        "gadgetCooldown"
+      ],
+      "rarity": "",
+      "role": "",
+      "createdAt": "2026-11-04T05:32:51.598Z",
+      "updatedAt": "2026-11-04T05:32:51.598Z",
+      "needsReview": true,
+      "reviewInfo": {
+        "type": "new",
+        "changes": [
+          "신규 브롤러 추가"
+        ],
+        "detectedAt": "2026-11-04T05:32:51.598Z"
+      }
+    },
+    {
+      "id": 16000112,
+      "name": "REY",
+      "firstGadget": {
+        "name": "QUEEN'S GAMBIT",
+        "image": null
+      },
+      "secondGadget": {
+        "name": "REY LOPEZ",
+        "image": null
+      },
+      "firstStarPower": {
+        "name": "CLOCK MANAGEMENT",
+        "image": null
+      },
+      "secondStarPower": {
+        "name": "EN PASSANT",
+        "image": null
+      },
+      "hypercharge": {
+        "name": "",
+        "image": null
+      },
+      "gadgetBuff": {
+        "name": "",
+        "image": null
+      },
+      "starPowerBuff": {
+        "name": "",
+        "image": null
+      },
+      "hyperchargeBuff": {
+        "name": "",
+        "image": null
+      },
+      "rareGears": [
+        "speed",
+        "health",
+        "damage",
+        "vision",
+        "shield",
+        "gadgetCooldown"
+      ],
+      "rarity": "",
+      "role": "",
+      "createdAt": "2026-11-04T05:32:51.598Z",
+      "updatedAt": "2026-11-04T05:32:51.598Z",
+      "needsReview": true,
+      "reviewInfo": {
+        "type": "new",
+        "changes": [
+          "신규 브롤러 추가"
+        ],
+        "detectedAt": "2026-11-04T05:32:51.598Z"
+      }
+    },
+    {
+      "id": 16000113,
+      "name": "RUBY",
+      "firstGadget": {
+        "name": "SHUFFLE AND CUT",
+        "image": null
+      },
+      "secondGadget": {
+        "name": "STACK THE DECK",
+        "image": null
+      },
+      "firstStarPower": {
+        "name": "LUCKY NUMBER",
+        "image": null
+      },
+      "secondStarPower": {
+        "name": "DOUBLE OR NOTHING",
+        "image": null
+      },
+      "hypercharge": {
+        "name": "",
+        "image": null
+      },
+      "gadgetBuff": {
+        "name": "",
+        "image": null
+      },
+      "starPowerBuff": {
+        "name": "",
+        "image": null
+      },
+      "hyperchargeBuff": {
+        "name": "",
+        "image": null
+      },
+      "rareGears": [
+        "speed",
+        "health",
+        "damage",
+        "vision",
+        "shield",
+        "gadgetCooldown"
+      ],
+      "rarity": "",
+      "role": "",
+      "createdAt": "2026-11-04T05:32:51.598Z",
+      "updatedAt": "2026-11-04T05:32:51.598Z",
+      "needsReview": true,
+      "reviewInfo": {
+        "type": "new",
+        "changes": [
+          "신규 브롤러 추가"
+        ],
+        "detectedAt": "2026-11-04T05:32:51.598Z"
+      }
     }
   ]
 }
