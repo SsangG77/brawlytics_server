@@ -1661,7 +1661,7 @@
           "새 가젯: NORTH WIND WALL",
           "하이퍼차지 변경: BLIZZARD → RAGING BLIZZARD"
         ],
-        "detectedAt": "2026-11-04T05:32:51.598Z"
+        "detectedAt": "2026-11-25T14:51:09.866Z"
       }
     },
     {
@@ -1811,7 +1811,7 @@
         "changes": [
           "하이퍼차지 변경: STAGE 5 → JUICED UP!"
         ],
-        "detectedAt": "2026-11-04T05:32:51.598Z"
+        "detectedAt": "2026-11-25T14:51:09.866Z"
       }
     },
     {
@@ -1963,7 +1963,7 @@
           "새 가젯: AVALANCHE",
           "새 스타파워: COLD SNAP"
         ],
-        "detectedAt": "2026-11-04T05:32:51.598Z"
+        "detectedAt": "2026-11-25T14:51:09.866Z"
       }
     },
     {
@@ -2968,7 +2968,7 @@
           "새 가젯: PRANKSTER'S SURPRISE",
           "새 스타파워: JESTER'S PRIVILEGE"
         ],
-        "detectedAt": "2026-11-04T05:32:51.598Z"
+        "detectedAt": "2026-11-25T14:51:09.866Z"
       }
     },
     {
@@ -3070,7 +3070,7 @@
         "changes": [
           "새 스타파워: GOBSTOPPER"
         ],
-        "detectedAt": "2026-11-04T05:32:51.598Z"
+        "detectedAt": "2026-11-25T14:51:09.866Z"
       }
     },
     {
@@ -3880,7 +3880,7 @@
           "새 가젯: SECRET FORMULA",
           "새 스타파워: STICKY TOPPINGS"
         ],
-        "detectedAt": "2026-11-04T05:32:51.598Z"
+        "detectedAt": "2026-11-25T14:51:09.866Z"
       }
     },
     {
@@ -5095,7 +5095,7 @@
         "image": "AMMO ATTRACTOR.png"
       },
       "hypercharge": {
-        "name": "",
+        "name": "COSMIC CAPTURE",
         "image": null
       },
       "gadgetBuff": {
@@ -5122,7 +5122,14 @@
       "role": "controller",
       "createdAt": "2026-09-04T23:39:49.817Z",
       "updatedAt": "2026-10-23T08:50:12.271Z",
-      "needsReview": false
+      "needsReview": true,
+      "reviewInfo": {
+        "type": "changed",
+        "changes": [
+          "하이퍼차지 추가: COSMIC CAPTURE"
+        ],
+        "detectedAt": "2026-11-25T14:51:09.866Z"
+      }
     },
     {
       "id": 16000110,
@@ -5144,7 +5151,7 @@
         "image": "BUG BANDAGE.png"
       },
       "hypercharge": {
-        "name": "",
+        "name": "BUG SWARM",
         "image": null
       },
       "gadgetBuff": {
@@ -5171,7 +5178,14 @@
       "role": "damageDealer",
       "createdAt": "2026-09-04T23:39:49.817Z",
       "updatedAt": "2026-10-23T08:55:45.186Z",
-      "needsReview": false
+      "needsReview": true,
+      "reviewInfo": {
+        "type": "changed",
+        "changes": [
+          "하이퍼차지 추가: BUG SWARM"
+        ],
+        "detectedAt": "2026-11-25T14:51:09.866Z"
+      }
     },
     {
       "id": 16000111,
